@@ -1,0 +1,43 @@
+body {
+    background-color: #f4f4f4;
+}
+
+.conteudo {
+    padding-top: 90px;
+}
+
+.card-produto {
+    height: 100%;
+}
+
+.card-produto img {
+    height: 180px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.preco {
+    font-weight: bold;
+    color: #198754;
+}
+
+.item-carrinho {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    .conteudo {
+        padding-top: 80px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .card-produto img {
+        height: 140px;
+    }
+}
